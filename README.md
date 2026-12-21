@@ -22,6 +22,8 @@ I enjoy solving practical business problems, identifying trends and communicatin
 | Statistical Analysis | SPSS, Statistics |
 | Data Cleaning | Excel, Python (Pandas) |
 | Data Visualisation | Power BI, Excel |
+
+
 TECHNOLOGIES & TOOLS
 Microsoft Excel
 MySQL
@@ -30,7 +32,7 @@ Python
 Pandas
 SPSS
 
-Illustration of the badge collection; GitHub will render the actual Shields.io images.
+
 ## 📂 FEATURED PROJECTS
 
 My portfolio is currently being developed. Projects will include:
