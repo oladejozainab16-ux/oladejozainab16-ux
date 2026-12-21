@@ -1,39 +1,53 @@
-# Hi, I'm Zainab Oladejo 👋
+# ZOMOMA | DATA ANALYTICS PORTFOLIO
 
-### Business Data Analyst | Excel | SQL | Power BI | Python
+### Hi, I'm Zainab Oladejo 👋
 
-I am a Business Data Analyst with a background in Statistics and a passion for transforming raw data into meaningful insights that support better business decisions.
+**Business Data Analyst | Turning Data Into Decisions**
 
-I work with data cleaning, analysis, visualisation and statistical techniques to identify trends, evaluate performance and communicate actionable findings.
+I am a Business Data Analyst with a B.Sc. in Statistics and a passion for transforming raw data into meaningful insights that support business growth and informed decision-making.
 
-## 🛠️ Technical Skills
+My work focuses on data cleaning, exploratory analysis, statistical analysis, business intelligence and data visualisation.
 
-- **Excel:** Data cleaning, PivotTables and analysis
-- **SQL (MySQL):** Data querying, joins, aggregations and window functions
-- **Power BI:** Data modelling, DAX and interactive dashboards
-- **Python:** Data analysis and cleaning with Pandas
-- **SPSS:** Statistical analysis and research
-- **Statistics:** Descriptive and inferential statistics, regression analysis
+I enjoy solving practical business problems, identifying trends and communicating insights through clear, actionable recommendations.
 
-## 📊 Featured Projects
+---
 
-Projects coming soon. I'm building a portfolio of practical data analytics projects.
+## 🛠️ TECHNICAL SKILLS
 
-## 🎓 Education
+| Area | Tools & Skills |
+|---|---|
+| Data Analysis | Microsoft Excel, Python |
+| Database Management | MySQL |
+| Business Intelligence | Power BI, DAX |
+| Statistical Analysis | SPSS, Statistics |
+| Data Cleaning | Excel, Python (Pandas) |
+| Data Visualisation | Power BI, Excel |
+
+## 📂 FEATURED PROJECTS
+
+My portfolio is currently being developed. Projects will include:
+
+- **Superstore Sales & Profitability Analysis** — Business performance, discount impact and profitability.
+- **Malaria Survival Outcome Analysis** — Statistical research using SPSS and Excel.
+- **Retail Business Analytics** — Practical analysis and recommendations for a local minimart.
+- **SQL Business Analysis** — Practical database querying and analysis.
+
+## 🎓 EDUCATION
 
 **B.Sc. Statistics**  
-University of Ilorin
+University of Ilorin | 2026
 
-## 📜 Certifications
+## 📜 CERTIFICATIONS
 
 - Microsoft Certified: Power BI Data Analyst Associate
 - Data Analysis Programme — Her Tech Africa
 
-## 📫 Connect With Me
+## 🤝 LET'S CONNECT
 
-- **LinkedIn:** [Zainab Oladejo](https://www.linkedin.com/in/zainab-oladejo-zomoma2)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/zainab-oladejo-zomoma2)
 - **Email:** oladejozainab16@gmail.com
 
 ---
 
-*Turning data into insights. Turning insights into decisions.*
+**ZOMOMA DATA LAB**  
+*Turning Data Into Insights. Turning Insights Into Decisions.*
