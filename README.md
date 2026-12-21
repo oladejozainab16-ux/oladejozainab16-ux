@@ -39,6 +39,13 @@ I enjoy solving practical business problems, identifying trends and communicatin
 
 
 
+## 📈 GITHUB STATISTICS
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=oladejozainab16-ux&show_icons=true&theme=transparent&hide_border=true&title_color=102A43&icon_color=247BA0" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oladejozainab16-ux&layout=compact&theme=transparent&hide_border=true&title_color=102A43" height="165" />
+</p>
+
 ## 📂 FEATURED PROJECTS
 
 My portfolio is currently being developed. Projects will include:
